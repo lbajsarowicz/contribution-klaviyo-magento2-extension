@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 <!-- BEGIN RELEASE NOTES -->
 ### [Unreleased]
 
+#### Fixed
+- Checkout no longer loads the Klaviyo email component or the shipping payload mixin when the extension is disabled for the current scope.
+
 ### [5.2.1] - 2026-12-14
 
 #### Changed
